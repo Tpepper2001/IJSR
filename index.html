@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Join IJSR's 6-month Graduate Trainee Program for Research Writers. Gain mentorship, publish in peer-reviewed journals, and earn a stipend." />
+    <meta name="keywords" content="research writing, academic training, graduate program, IJSR, scientific publishing" />
+    <meta name="author" content="International Journal of Scientific Research" />
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="IJSR Graduate Trainee Program - Research Writers" />
+    <meta property="og:description" content="Launch your academic career with hands-on research writing, mentorship, and global publication opportunities." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yoursite.com/ijsr-trainee" />
+    <meta property="og:image" content="https://yoursite.com/og-image.jpg" />
+
+    <title>IJSR Graduate Trainee Program - Research Writers</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --text-dark: #2d3748;
+            --text-light: #718096;
+            --bg-light: #f7fafc;
+            --white: #ffffff;
+            --success: #22543d;
+            --error: #742a2a;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: var(--primary-gradient);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            padding: 18px 0;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .apply-btn {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 12px 32px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 15px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .apply-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            color: white;
+            position: relative;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            animation: fadeInUp 0.8s ease;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 32px;
+            opacity: 0.95;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 0.8s ease 0.2s backwards;
+        }
+
+        .hero-cta {
+            animation: fadeInUp 0.8s ease 0.4s backwards;
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Sections */
+        .content-section, .requirements, .timeline, .cta-section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 50px;
+            color: var(--text-dark);
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: all 0.3s ease;
+            border: 1px solid #f1f5f9;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 35px rgba(102, 126, 234, 0.15);
+        }
+
+        .feature-icon {
+            width: 64px;
+            height: 64px;
+            background: var(--primary-gradient);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .feature-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: var(--text-dark);
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        /* Requirements */
+        .requirements {
+            background: var(--primary-gradient);
+            color: white;
+        }
+
+        .requirements .section-title {
+            color: white;
+        }
+
+        .req-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .req-item {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 24px;
+            border-radius: 12px;
+            border-left: 5px solid white;
+            transition: transform 0.3s;
+        }
+
+        .req-item:hover {
+            transform: translateX(8px);
+        }
+
+        .req-item h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+            font-weight: 600;
+        }
+
+        /* Timeline */
+        .timeline {
+            background: var(--bg-light);
+        }
+
+        .timeline-items {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .timeline-items::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: #cbd5e0;
+            z-index: 0;
+        }
+
+        .timeline-item {
+            display: flex;
+            margin-bottom: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .timeline-dot {
+            width: 40px;
+            height: 40px;
+            background: var(--primary-gradient);
+            border-radius: 50%;
+            margin-right: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            flex-shrink: 0;
+            box-shadow: 0 0 0 6px rgba(102, 126, 234, 0.2);
+        }
+
+        .timeline-content h3 {
+            font-size: 20px;
+            margin-bottom: 8px;
+            color: var(--text-dark);
+        }
+
+        .timeline-content p {
+            color: var(--text-light);
+            font-size: 15px;
+        }
+
+        /* CTA & Form */
+        .cta-section {
+            background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+            color: white;
+        }
+
+        .cta-section h2 {
+            font-size: 40px;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .cta-section > .container > p {
+            font-size: 18px;
+            margin-bottom: 50px;
+            opacity: 0.9;
+            text-align: center;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .application-form {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+            color: var(--text-dark);
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .form-group.full-width {
+            grid-column: span 2;
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            color: var(--text-dark);
+            font-weight: 600;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            padding: 14px;
+            border: 2px solid var(--border);
+            border-radius: 10px;
+            font-size: 15px;
+            transition: border-color 0.3s ease;
+            font-family: inherit;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #667eea;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .checkbox-group label {
+            flex-direction: row;
+            align-items: center;
+            font-weight: 500;
+            cursor: pointer;
+            font-size: 14px;
+            color: var(--text-light);
+        }
+
+        .checkbox-group input[type="checkbox"] {
+            width: auto;
+            margin-right: 10px;
+            accent-color: #667eea;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background: var(--primary-gradient);
+            color: white;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+        }
+
+        .submit-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .form-message {
+            margin-top: 20px;
+            padding: 16px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 600;
+            display: none;
+            font-size: 15px;
+        }
+
+        .form-message.success {
+            background: #d1fae5;
+            color: var(--success);
+            border: 1px solid #a7f3d0;
+            display: block;
+        }
+
+        .form-message.error {
+            background: #fee2e2;
+            color: var(--error);
+            border: 1px solid #fecaca;
+            display: block;
+        }
+
+        .privacy-note {
+            font-size: 13px;
+            color: #94a3b8;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0f172a;
+            color: #cbd5e0;
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 14px;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 36px; }
+            .hero p { font-size: 18px; }
+            .section-title { font-size: 30px; }
+            .form-row, .form-group.full-width { grid-column: span 1; }
+            .application-form { padding: 30px 20px; }
+            .timeline-items::before { left: 19px; }
+        }
+
+        @media (max-width: 480px) {
+            .hero { padding: 80px 20px; }
+            .hero h1 { font-size: 32px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Google Analytics (Replace with your ID) -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXX');
+    </script> -->
+
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo" aria-label="IJSR Logo">IJSR</div>
+                <a href="#apply" class="apply-btn" aria-label="Apply to the program">Apply Now</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Graduate Trainee Program</h1>
+            <p>Join IJSR's elite research writing team and launch your academic career</p>
+            <div class="hero-cta">
+                <a href="#learn-more" class="apply-btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="learn-more">
+        <div class="container">
+            <h2 class="section-title">Program Highlights</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3>Comprehensive Training</h3>
+                    <p>Receive expert mentorship in academic research methodology, scientific writing, and publication standards.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✍️</div>
+                    <h3>Real-World Experience</h3>
+                    <p>Work on actual research papers across multiple disciplines, building a portfolio of published work.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎓</div>
+                    <h3>Career Development</h3>
+                    <p>Gain skills that open doors to academic careers, research institutions, and scholarly publishing worldwide.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3>Global Network</h3>
+                    <p>Connect with researchers, academics, and professionals from around the world.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3>Competitive Stipend</h3>
+                    <p>Receive a competitive monthly stipend while gaining invaluable experience.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h3>Certification</h3>
+                    <p>Earn a recognized certification validating your expertise in research writing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="requirements">
+        <div class="container">
+            <h2 class="section-title">Eligibility Requirements</h2>
+            <div class="req-list">
+                <div class="req-item">
+                    <h3>✓ Education</h3>
+                    <p>Bachelor's or Master's degree in any discipline</p>
+                </div>
+                <div class="req-item">
+                    <h3>✓ Writing Skills</h3>
+                    <p>Excellent command of English with strong writing abilities</p>
+                </div>
+                <div class="req-item">
+                    <h3>✓ Research Interest</h3>
+                    <p>Passion for academic research and scholarly communication</p>
+                </div>
+                <div class="req-item">
+                    <h3>✓ Attention to Detail</h3>
+                    <p>Meticulous approach to editing and fact-checking</p>
+                </div>
+                <div class="req-item">
+                    <h3>✓ Time Commitment</h3>
+                    <p>Available for 6-month full-time program</p>
+                </div>
+                <div class="req-item">
+                    <h3>✓ Technical Skills</h3>
+                    <p>Proficiency in MS Office and reference management tools</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="timeline">
+        <div class="container">
+            <h2 class="section-title">Program Timeline</h2>
+            <div class="timeline-items">
+                <div class="timeline-item">
+                    <div class="timeline-dot">1</div>
+                    <div class="timeline-content">
+                        <h3>Month 1–2: Foundation</h3>
+                        <p>Learn academic writing standards, research methodologies, citation systems, and journal guidelines through structured workshops.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">2</div>
+                    <div class="timeline-content">
+                        <h3>Month 3–4: Application</h3>
+                        <p>Begin working on real research papers under supervision, practicing editing, formatting, and feedback.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot">3</div>
+                    <div class="timeline-content">
+                        <h3>Month 5–6: Mastery</h3>
+                        <p>Take on independent projects, manage submissions, and prepare for your next career step.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="apply">
+        <div class="container">
+            <h2>Apply to the Program</h2>
+            <p>Complete the form below to join the next cohort of research writers.</p>
+            
+            <div class="application-form">
+                <form id="applicationForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="country">Country *</label>
+                            <input type="text" id="country" name="country" required aria-required="true">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="degree">Highest Degree *</label>
+                            <select id="degree" name="degree" required aria-required="true">
+                                <option value="">Select Degree</option>
+                                <option value="bachelor">Bachelor's Degree</option>
+                                <option value="master">Master's Degree</option>
+                                <option value="phd">PhD</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="fieldOfStudy">Field of Study *</label>
+                            <input type="text" id="fieldOfStudy" name="fieldOfStudy" required aria-required="true">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="university">University/Institution *</label>
+                        <input type="text" id="university" name="university" required aria-required="true">
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="experience">Research/Writing Experience *</label>
+                        <textarea id="experience" name="experience" rows="4" placeholder="Describe your research and writing experience..." required aria-required="true"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="motivation">Why do you want to join this program? *</label>
+                        <textarea id="motivation" name="motivation" rows="4" placeholder="Tell us your motivation..." required aria-required="true"></textarea>
+                    </div>
+                    
+                    <div class="form-group full-width">
+                        <label for="resume">Resume/CV (Link) *</label>
+                        <input type="url" id="resume" name="resume" placeholder="https://drive.google.com/..." required aria-required="true">
+                    </div>
+                    
+                    <div class="form-group full-width checkbox-group">
+                        <label>
+                            <input type="checkbox" id="availability" name="availability" required aria-required="true">
+                            I confirm my availability for the 6-month full-time program
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                    <div id="formMessage" class="form-message" role="alert"></div>
+                    <p class="privacy-note">Your information is secure and will only be used for application processing.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 International Journal of Scientific Research. All rights reserved.</p>
+            <p>Building the next generation of research writers.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('applicationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const submitBtn = this.querySelector('.submit-btn');
+            const formMessage = document.getElementById('formMessage');
+            const formData = new FormData(this);
+
+            // Client-side validation
+            let isValid = true;
+            this.querySelectorAll('input[required], textarea[required], select[required]').forEach(field => {
+                if (!field.value.trim() || (field.type === 'checkbox' && !field.checked)) {
+                    isValid = false;
+                    field.style.borderColor = '#ef4444';
+                } else {
+                    field.style.borderColor = '';
+                }
+            });
+
+            if (!isValid) {
+                formMessage.className = 'form-message error';
+                formMessage.textContent = 'Please fill in all required fields.';
+                return;
+            }
+
+            // Disable button
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Preparing Email...';
+
+            // Build email
+            const data = Object.fromEntries(formData);
+            const emailBody = `
+New Application for IJSR Graduate Trainee Program
+
+PERSONAL INFORMATION
+====================
+Full Name: ${data.fullName}
+Email: ${data.email}
+Phone: ${data.phone}
+Country: ${data.country}
+
+ACADEMIC BACKGROUND
+===================
+Highest Degree: ${data.degree.charAt(0).toUpperCase() + data.degree.slice(1)}
+Field of Study: ${data.fieldOfStudy}
+University/Institution: ${data.university}
+
+EXPERIENCE & MOTIVATION
+=======================
+Research/Writing Experience:
+${data.experience}
+
+Motivation:
+${data.motivation}
+
+DOCUMENTS
+=========
+Resume/CV: ${data.resume}
+
+Submitted: ${new Date().toLocaleString()}
+            `.trim();
+
+            const subject = encodeURIComponent(`Application: ${data.fullName} - IJSR Trainee Program`);
+            const body = encodeURIComponent(emailBody);
+            const recipients = 'oluwatoyinishola2024@gmail.com,olakunleogungbade@yahoo.com';
+            const mailtoLink = `mailto:${recipients}?subject=${subject}&body=${body}`;
+
+            // Try to open mailto
+            const opened = window.location.href = mailtoLink;
+
+            // Fallback: Show copyable content
+            setTimeout(() => {
+                formMessage.className = 'form-message success';
+                formMessage.innerHTML = `
+                    <strong>Email client opened!</strong><br>
+                    If nothing happened, <a href="${mailtoLink}" style="color:#22543d;text-decoration:underline;">click here</a> or copy the details below:<br><br>
+                    <textarea style="width:100%;height:80px;font-size:12px;">To: ${recipients}
+Subject: ${decodeURIComponent(subject)}
+
+${decodeURIComponent(body)}</textarea>
+                `;
+
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit Application';
+            }, 1000);
+        });
+
+        // Real-time validation reset
+        document.querySelectorAll('input, textarea, select').forEach(field => {
+            field.addEventListener('input', () => {
+                if (field.value.trim()) field.style.borderColor = '';
+            });
+        });
+    </script>
+</body>
+</html>
